@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinators selectors </title>
+
+    <style>
+        
+        .blog p {
+            color: blue;
+        }
+
+        
+        .menu > li {
+            font-weight: bold;
+        }
+
+        
+        h2 + p {
+            color: red;
+        }
+
+        
+        h3 ~ p {
+            background-color: yellow;
+        }
+
+        div {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+
+ <h1>CSS Combinator Selectors Practice</h1>
+
+    <!-- Descendant Selector -->
+    <div>
+        <h2>1. Descendant Selector</h2>
+        <div class="blog">
+            <p>First paragraph in blog (blue).</p>
+            <div>
+                <p>Nested paragraph in blog (also blue).</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Child Selector -->
+    <div>
+        <h2>2. Child Selector</h2>
+        <ul class="menu">
+            <li>Home (bold)</li>
+            <li>About (bold)
+                <ul>
+                    <li>Team (normal)</li>
+                    <li>Mission (normal)</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Adjacent Sibling Selector -->
+    <div>
+        <h2>3. Adjacent Sibling Selector</h2>
+        <p>This paragraph is immediately after h2 (red).</p>
+        <p>This one is not affected.</p>
+    </div>
+
+    <!-- General Sibling Selector -->
+    <div>
+        <h2>4. General Sibling Selector</h2>
+        <h3>div Title</h3>
+        <p>First paragraph after h3 (yellow background).</p>
+        <p>Second paragraph after h3 (yellow background).</p>
+    </div>
+
+    
+</body>
+</html>
+
+
+    
